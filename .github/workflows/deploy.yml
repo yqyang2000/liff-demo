@@ -33,7 +33,6 @@ jobs:
         env:
           # 從 repo 的 Actions Variables 讀取 LIFF ID
           VITE_LIFF_ID: ${{ vars.VITE_LIFF_ID }}
-          VITE_API_URL: ${{ vars.VITE_API_URL }}
 
       - uses: actions/configure-pages@v5
 
