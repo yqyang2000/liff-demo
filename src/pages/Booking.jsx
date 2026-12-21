@@ -4,7 +4,7 @@ import "./Booking.css";
 import liff, {initLiff} from "../liff";
 
 const API_URL = 
-  import.meta.env.VITE_API_URL;
+  import.meta.env.VITE_API_URL || "http://localhost:8010";
 
 const ROOM_LABELS = {
   無景房:"溫馨套房(無景)",
