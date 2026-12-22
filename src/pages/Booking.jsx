@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from "react";
 import "./Booking.css";
-import liff, {initLiff} from "../liff"
+import liff, {initLiff} from "../liff";
 
 const API_URL = 
   import.meta.env.VITE_API_URL;
